@@ -1,0 +1,33 @@
+Explicatii Tehnice:
+
+Configurare Server (0.0.0.0):
+In server.py, linia `host = '0.0.0.0'` configureaza serverul sa "auda" cereri de conectare de pe TOATE interfetele de retea disponibile ale calculatorului.
+- Daca am folosi 'localhost' sau '127.0.0.1', serverul ar accepta doar conexiuni de la aceeasi masina.
+- Folosind '0.0.0.0', serverul este vizibil si pentru alte calculatoare din aceeasi retea locala (LAN), permitand un chat real intre dispozitive diferite.
+
+Conexiune Client (10.28.10.137):
+In client.py, linia `client.connect(('10.28.10.137', 5555))` specifica exact unde sa se conecteze clientul.
+- '10.28.10.137': Este Adresa IP a calculatorului unde ruleaza serverul. Clientul "suna" la aceasta adresa. Daca serverul ruleaza pe acelasi calculator, se poate folosi si '127.0.0.1'.
+- 5555: Este Portul, ca o "extensie" sau "usa" specifica pe acea adresa IP. Serverul asteapta la usa 5555, deci clientul trebuie sa bata la usa 5555.
+
+________________________________________________________
+
+Pasi de lucru pentru executare:
+
+1. Pornire Server:
+   Deschideti un terminal si rulati comanda:
+   python server.py
+
+   Serverul va porni si va astepta conexiuni de la clienti.
+
+2. Pornire Client:
+   Deschideti un terminal nou (diferit de cel cu serverul) si rulati comanda:
+   python client.py
+
+   Puteti deschide mai multe terminale si rula 'python client.py' in fiecare pentru a simula mai multi utilizatori conectati in acelasi timp.
+
+3. Utilizare:
+   - Introduceti numele de utilizator cand vi se cere.
+   - Scrieti mesaje in terminal pentru a comunica cu ceilalti clienti.
+   - Tastati 'exit' pentru a inchide conexiunea.
+
